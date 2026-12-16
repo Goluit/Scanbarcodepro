@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://scanbarcode-pro.vercel.app/sitemap.xml
+Sitemap: https://scanbarcodepro.online/sitemap.xml

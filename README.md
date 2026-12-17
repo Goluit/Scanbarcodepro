@@ -3,7 +3,7 @@
 **Alat pemindai barcode & QR code online gratis terbaik di Indonesia.**  
 Scan langsung dari kamera HP atau upload gambar. Tanpa aplikasi, 100% privat, super cepat.
 
-🔗 **Live Demo**: [https://scanbarcode-pro.vercel.app](https://scanbarcode-pro.vercel.app)
+🔗 **Live Demo**: [https://scanbarcodepro.online](https://scanbarcodepro.online)
 
 ---
 
@@ -22,7 +22,7 @@ Scan langsung dari kamera HP atau upload gambar. Tanpa aplikasi, 100% privat, su
 
 ## Cara Menggunakan
 
-1. Buka [https://scanbarcode-pro.vercel.app](https://scanbarcode-pro.vercel.app)
+1. Buka [https://scanbarcodepro.online](https://scanbarcodepro.online)
 2. Klik **Mulai Kamera**
 3. Izinkan akses kamera
 4. Arahkan ke barcode / QR Code
@@ -49,9 +49,9 @@ Atau gunakan fitur **Upload Gambar** jika kamera bermasalah.
 
 ## Link Lainnya
 
-- Main Website: [https://scanbarcode-pro.vercel.app](https://scanbarcode-pro.vercel.app)
-- Scanner Page: [https://scanbarcode-pro.vercel.app/scanner.html](https://scanbarcode-pro.vercel.app/scanner.html)
-- QR Generator: [https://scanbarcode-pro.vercel.app/generator.html](https://scanbarcode-pro.vercel.app/generator.html)
+- Main Website: [https://scanbarcodepro.online](https://scanbarcodepro.online)
+- Scanner Page: [https://scanbarcodepro.online/scanner](https://scanbarcodepro.online/scanner)
+- QR Generator: [https://scanbarcodepro.online/generator](https://scanbarcodepro.online/generator)
 
 ---
 

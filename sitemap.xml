@@ -3,159 +3,155 @@
 
   <!-- Homepage -->
   <url>
-    <loc>https://Scanbarcodepro.online/</loc>
-    <lastmod>2026-10-16</lastmod>
+    <loc>https://scanbarcodepro.online/</loc>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
 
   <!-- Language Versions -->
   <url>
-    <loc>https://Scanbarcodepro.online/hi/</loc>
-    <lastmod>2026-10-16</lastmod>
+    <loc>https://scanbarcodepro.online/hi/</loc>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
   </url>
 
-  
   <url>
-    <loc>https://Scanbarcodepro.online/en</loc>
-    <lastmod>2026-10-16</lastmod>
+    <loc>https://scanbarcodepro.online/en/</loc>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
   </url>
-
-
 
   <!-- Main Tools -->
   <url>
-    <loc>https://Scanbarcodepro.online/scanner.html</loc>
-    <lastmod>2026-10-16</lastmod>
+    <loc>https://scanbarcodepro.online/scanner</loc>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
   </url>
 
   <url>
-    <loc>https://Scanbarcodepro.online/generator.html</loc>
-    <lastmod>2026-10-16</lastmod>
+    <loc>https://scanbarcodepro.online/generator</loc>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.93</priority>
   </url>
 
   <url>
-    <loc>https://Scanbarcodepro.online/barcode.html</loc>
-    <lastmod>2026-10-16</lastmod>
+    <loc>https://scanbarcodepro.online/barcode</loc>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.93</priority>
   </url>
 
   <url>
-    <loc>https://Scanbarcodepro.online/scanresult.html</loc>
-    <lastmod>2026-10-16</lastmod>
+    <loc>https://scanbarcodepro.online/scanresult</loc>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
   </url>
 
   <!-- Keyword Landing Pages -->
   <url>
-    <loc>https://Scanbarcodepro.online/free-online-barcode-scan.html</loc>
-    <lastmod>2026-10-16</lastmod>
+    <loc>https://scanbarcodepro.online/free-online-barcode-scan</loc>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.92</priority>
   </url>
 
   <url>
-    <loc>https://Scanbarcodepro.online/free-online-qr-code-scan.html</loc>
-    <lastmod>2026-10-16</lastmod>
+    <loc>https://scanbarcodepro.online/free-online-qr-code-scan</loc>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.92</priority>
   </url>
 
   <url>
-    <loc>https://Scanbarcodepro.online/qr-code-scanner-from-image.html</loc>
-    <lastmod>2026-10-26</lastmod>
+    <loc>https://scanbarcodepro.online/qr-code-scanner-from-image</loc>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
   </url>
 
   <!-- Blog -->
   <url>
-    <loc>https://Scanbarcodepro.online/blog.html</loc>
-    <lastmod>2026-10-16</lastmod>
+    <loc>https://scanbarcodepro.online/blog</loc>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
   </url>
 
   <!-- Articles -->
   <url>
-    <loc>https://Scanbarcodepro.online/cara-scan-qris.html</loc>
-    <lastmod>2026-10-16</lastmod>
+    <loc>https://scanbarcodepro.online/cara-scan-qris</loc>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
 
   <url>
-    <loc>https://Scanbarcodepro.online/cara-scan-barcode-wifi.html</loc>
-    <lastmod>2026-10-16</lastmod>
+    <loc>https://scanbarcodepro.online/cara-scan-barcode-wifi</loc>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
 
   <url>
-    <loc>https://Scanbarcodepro.online/cara-scan-resi.html</loc>
-    <lastmod>2026-10-16</lastmod>
+    <loc>https://scanbarcodepro.online/cara-scan-resi</loc>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
 
   <url>
-    <loc>https://Scanbarcodepro.online/cara-cek-resi-barcode.html</loc>
-    <lastmod>2026-10-16</lastmod>
+    <loc>https://scanbarcodepro.online/cara-cek-resi-barcode</loc>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
 
   <url>
-    <loc>https://Scanbarcodepro.online/cara-scan-barcode-di-hp.html</loc>
-    <lastmod>2026-10-16</lastmod>
+    <loc>https://scanbarcodepro.online/cara-scan-barcode-di-hp</loc>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
 
   <url>
-    <loc>https://Scanbarcodepro.online/tips-scan-barcode-rusak.html</loc>
-    <lastmod>2026-10-16</lastmod>
+    <loc>https://scanbarcodepro.online/tips-scan-barcode-rusak</loc>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
 
   <url>
-    <loc>https://Scanbarcodepro.online/perbedaan-qris-static-vs-dynamic.html</loc>
-    <lastmod>2026-10-16</lastmod>
+    <loc>https://scanbarcodepro.online/perbedaan-qris-static-vs-dynamic</loc>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
 
   <url>
-    <loc>https://Scanbarcodepro.online/online-scanner-vs-aplikasi-mobile.html</loc>
-    <lastmod>2026-10-16</lastmod>
+    <loc>https://scanbarcodepro.online/online-scanner-vs-aplikasi-mobile</loc>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
 
   <url>
-    <loc>https://Scanbarcodepro.online/jenis-barcode.html</loc>
-    <lastmod>2026-10-16</lastmod>
+    <loc>https://scanbarcodepro.online/jenis-barcode</loc>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>
   </url>
 
   <url>
-    <loc>https://Scanbarcodepro.online/faq.html</loc>
-    <lastmod>2026-10-16</lastmod>
+    <loc>https://scanbarcodepro.online/faq</loc>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>
   </url>
 
 </urlset>
-
